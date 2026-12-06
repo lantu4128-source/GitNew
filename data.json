@@ -1,6 +1,6 @@
 {
-  "timestamp": 1796460223908,
-  "date": "2026-12-05",
+  "timestamp": 1796545760171,
+  "date": "2026-12-06",
   "categories": {
     "llm": {
       "topStars": [
@@ -9,96 +9,96 @@
           "name": "ollama",
           "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
           "url": "https://github.com/ollama/ollama",
-          "stars": 189174,
-          "forks": 19407,
+          "stars": 189303,
+          "forks": 19430,
           "language": "Go",
           "createdAt": "2023-06-26T19:39:32Z",
           "updatedAt": "2026-12-05T03:00:09Z",
-          "starGrowthPerDay": 114.3898693042606
+          "starGrowthPerDay": 129
         },
         {
           "owner": "huggingface",
           "name": "transformers",
           "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
           "url": "https://github.com/huggingface/transformers",
-          "stars": 169637,
-          "forks": 35400,
+          "stars": 169672,
+          "forks": 35412,
           "language": "Python",
           "createdAt": "2018-10-29T13:56:00Z",
-          "updatedAt": "2026-12-05T02:59:52Z",
-          "starGrowthPerDay": 37.09533076924859
+          "updatedAt": "2026-12-06T01:29:48Z",
+          "starGrowthPerDay": 35
         },
         {
           "owner": "ggml-org",
           "name": "llama.cpp",
           "description": "LLM inference in C/C++",
           "url": "https://github.com/ggml-org/llama.cpp",
-          "stars": 137357,
-          "forks": 26557,
+          "stars": 137762,
+          "forks": 26695,
           "language": "C++",
           "createdAt": "2023-03-10T18:58:00Z",
-          "updatedAt": "2026-12-05T07:45:21Z",
-          "starGrowthPerDay": 142.97868521813913
+          "updatedAt": "2026-12-06T07:49:18Z",
+          "starGrowthPerDay": 405
         },
         {
           "owner": "vllm-project",
           "name": "vllm",
           "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
           "url": "https://github.com/vllm-project/vllm",
-          "stars": 98236,
-          "forks": 25752,
+          "stars": 98292,
+          "forks": 25779,
           "language": "Python",
           "createdAt": "2023-02-09T11:23:20Z",
-          "updatedAt": "2026-12-05T08:32:46Z",
-          "starGrowthPerDay": 71.10291373010162
+          "updatedAt": "2026-12-06T07:58:30Z",
+          "starGrowthPerDay": 56
         },
         {
           "owner": "p-e-w",
           "name": "heretic",
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "url": "https://github.com/p-e-w/heretic",
-          "stars": 45574,
-          "forks": 8647,
+          "stars": 45774,
+          "forks": 8796,
           "language": "Python",
           "createdAt": "2025-09-21T05:46:16Z",
           "updatedAt": "2026-11-28T10:32:25Z",
-          "starGrowthPerDay": 210.20687435907536
+          "starGrowthPerDay": 200
         },
         {
           "owner": "lyogavin",
           "name": "airllm",
           "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
           "url": "https://github.com/lyogavin/airllm",
-          "stars": 43948,
-          "forks": 4563,
+          "stars": 43975,
+          "forks": 4565,
           "language": "Jupyter Notebook",
           "createdAt": "2023-06-12T16:28:41Z",
-          "updatedAt": "2026-12-05T06:13:26Z",
-          "starGrowthPerDay": 47.14432323408912
+          "updatedAt": "2026-12-06T06:13:21Z",
+          "starGrowthPerDay": 27
         },
         {
           "owner": "microsoft",
           "name": "BitNet",
           "description": "Official inference framework for 1-bit LLMs",
           "url": "https://github.com/microsoft/BitNet",
-          "stars": 42687,
-          "forks": 4041,
+          "stars": 42707,
+          "forks": 4043,
           "language": "C++",
           "createdAt": "2024-08-05T09:07:38Z",
           "updatedAt": "2026-07-27T05:52:06Z",
-          "starGrowthPerDay": 61.82862063487098
+          "starGrowthPerDay": 20
         },
         {
           "owner": "huggingface",
           "name": "pytorch-image-models",
           "description": "The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Vision Transformer (ViT), MobileNetV4, MobileNet-V3 & V2, RegNet, DPN, CSPNet, Swin Transformer, MaxViT, CoAtNet, ConvNeXt, and more",
           "url": "https://github.com/huggingface/pytorch-image-models",
-          "stars": 37323,
-          "forks": 5238,
+          "stars": 37325,
+          "forks": 5239,
           "language": "Python",
           "createdAt": "2019-02-02T05:51:12Z",
-          "updatedAt": "2026-12-04T23:05:32Z",
-          "starGrowthPerDay": 0.7728084070391898
+          "updatedAt": "2026-12-05T23:22:02Z",
+          "starGrowthPerDay": 2
         },
         {
           "owner": "QwenLM",
@@ -117,12 +117,12 @@
           "name": "Awesome-LLM",
           "description": "Awesome-LLM: a curated list of Large Language Model",
           "url": "https://github.com/Hannibal046/Awesome-LLM",
-          "stars": 27536,
-          "forks": 2801,
+          "stars": 27541,
+          "forks": 2802,
           "language": null,
           "createdAt": "2023-02-17T14:12:21Z",
           "updatedAt": "2025-07-31T02:38:24Z",
-          "starGrowthPerDay": 1.5457620714356766
+          "starGrowthPerDay": 5
         }
       ],
       "trending": [
@@ -131,120 +131,120 @@
           "name": "openset-llm",
           "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
           "url": "https://github.com/opensetlabs/openset-llm",
-          "stars": 3450,
-          "forks": 378,
+          "stars": 3501,
+          "forks": 392,
           "language": "Python",
           "createdAt": "2026-11-13T12:45:59Z",
           "updatedAt": "2026-12-04T04:32:12Z",
-          "starGrowthPerDay": 98.14165878364805
-        },
-        {
-          "owner": "enwove",
-          "name": "flyx",
-          "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
-          "url": "https://github.com/enwove/flyx",
-          "stars": 245,
-          "forks": 34,
-          "language": "C++",
-          "createdAt": "2026-11-23T08:48:17Z",
-          "updatedAt": "2026-12-05T08:19:49Z",
-          "starGrowthPerDay": 20.421609354002396
-        },
-        {
-          "owner": "huawei-csl",
-          "name": "MACaQ",
-          "description": "SOTA model-agnostic quantization for GGUF, local inference and beyond,  accepted at AAAI'27. Quantize and run text, image, video and audio models with llama.cpp, vLLM, Diffusers and PyTorch.",
-          "url": "https://github.com/huawei-csl/MACaQ",
-          "stars": 425,
-          "forks": 26,
-          "language": "C++",
-          "createdAt": "2026-11-10T08:52:22Z",
-          "updatedAt": "2026-12-04T12:13:05Z",
-          "starGrowthPerDay": 8.500458634804161
-        },
-        {
-          "owner": "zellige-ai",
-          "name": "basinkv",
-          "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
-          "url": "https://github.com/zellige-ai/basinkv",
-          "stars": 199,
-          "forks": 16,
-          "language": "Python",
-          "createdAt": "2026-12-01T00:32:11Z",
-          "updatedAt": "2026-12-05T04:03:48Z",
-          "starGrowthPerDay": 17.000917269608323
-        },
-        {
-          "owner": "hustvl",
-          "name": "MeT",
-          "description": "Native Scalable Memory Models with Transformers",
-          "url": "https://github.com/hustvl/MeT",
-          "stars": 114,
-          "forks": 16,
-          "language": null,
-          "createdAt": "2026-11-26T11:30:52Z",
-          "updatedAt": "2026-12-01T07:08:45Z",
-          "starGrowthPerDay": 20.86425806540013
-        },
-        {
-          "owner": "logitcai",
-          "name": "tinybrain",
-          "description": "A Chinese-first small language model built from scratch: open 60B-token dataset, tokenizer, mHC + Engram + MoE model, pretraining through RL, all in PyTorch. 从零做中文小模型，数据和代码全部开源",
-          "url": "https://github.com/logitcai/tinybrain",
-          "stars": 610,
-          "forks": 30,
-          "language": "Python",
-          "createdAt": "2026-11-13T06:56:52Z",
-          "updatedAt": "2026-11-30T00:30:00Z",
-          "starGrowthPerDay": 3.09115480096277
-        },
-        {
-          "owner": "nmjfry",
-          "name": "active-vision-transformers",
-          "description": "Active Vision Transformers 👁️ foveated ViTs with persistent memory. Up to 10x fewer FLOPs, runs DINOv3-B at up to 90fps on iPhone 13. Pretrained models & code for training your own active ViTs.",
-          "url": "https://github.com/nmjfry/active-vision-transformers",
-          "stars": 122,
-          "forks": 7,
-          "language": "Python",
-          "createdAt": "2026-11-28T14:36:15Z",
-          "updatedAt": "2026-12-04T11:13:36Z",
-          "starGrowthPerDay": 18.05940353371581
-        },
-        {
-          "owner": "mbzuai-oryx",
-          "name": "LoopedWSP",
-          "description": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-          "url": "https://github.com/mbzuai-oryx/LoopedWSP",
-          "stars": 149,
-          "forks": 24,
-          "language": "Python",
-          "createdAt": "2026-11-23T06:25:04Z",
-          "updatedAt": "2026-12-01T13:11:53Z",
-          "starGrowthPerDay": 12.317593604846548
-        },
-        {
-          "owner": "tobi",
-          "name": "dgx-station-autoresearch",
-          "description": "Autoresearched Rust + SM103 CUDA LLM inference engine for NVIDIA DGX Station GB300",
-          "url": "https://github.com/tobi/dgx-station-autoresearch",
-          "stars": 184,
-          "forks": 20,
-          "language": "Rust",
-          "createdAt": "2026-12-01T22:26:35Z",
-          "updatedAt": "2026-12-02T13:22:47Z",
-          "starGrowthPerDay": 8.500458634804161
+          "starGrowthPerDay": 51
         },
         {
           "owner": "NandhaKishorM",
           "name": "sthiti",
           "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
           "url": "https://github.com/NandhaKishorM/sthiti",
-          "stars": 134,
-          "forks": 17,
+          "stars": 159,
+          "forks": 19,
           "language": "Python",
           "createdAt": "2026-12-02T07:32:31Z",
-          "updatedAt": "2026-12-05T06:42:34Z",
-          "starGrowthPerDay": 10.046253103129
+          "updatedAt": "2026-12-05T11:33:18Z",
+          "starGrowthPerDay": 25
+        },
+        {
+          "owner": "Ndarrr07",
+          "name": "pro-llm-api-hub",
+          "description": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+          "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+          "stars": 162,
+          "forks": 0,
+          "language": "HTML",
+          "createdAt": "2026-11-26T23:24:29Z",
+          "updatedAt": "2026-12-06T02:57:29Z",
+          "starGrowthPerDay": 17.273347905770763
+        },
+        {
+          "owner": "logitcai",
+          "name": "tinybrain",
+          "description": "A Chinese-first small language model built from scratch: open 60B-token dataset, tokenizer, mHC + Engram + MoE model, pretraining through RL, all in PyTorch. 从零做中文小模型，数据和代码全部开源",
+          "url": "https://github.com/logitcai/tinybrain",
+          "stars": 613,
+          "forks": 30,
+          "language": "Python",
+          "createdAt": "2026-11-13T06:56:52Z",
+          "updatedAt": "2026-11-30T00:30:00Z",
+          "starGrowthPerDay": 3
+        },
+        {
+          "owner": "zellige-ai",
+          "name": "basinkv",
+          "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+          "url": "https://github.com/zellige-ai/basinkv",
+          "stars": 209,
+          "forks": 16,
+          "language": "Python",
+          "createdAt": "2026-12-01T00:32:11Z",
+          "updatedAt": "2026-12-06T05:25:15Z",
+          "starGrowthPerDay": 10
+        },
+        {
+          "owner": "enwove",
+          "name": "flyx",
+          "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+          "url": "https://github.com/enwove/flyx",
+          "stars": 253,
+          "forks": 34,
+          "language": "C++",
+          "createdAt": "2026-11-23T08:48:17Z",
+          "updatedAt": "2026-12-06T08:21:10Z",
+          "starGrowthPerDay": 8
+        },
+        {
+          "owner": "huawei-csl",
+          "name": "MACaQ",
+          "description": "SOTA model-agnostic quantization for GGUF, local inference and beyond,  accepted at AAAI'27. Quantize and run text, image, video and audio models with llama.cpp, vLLM, Diffusers and PyTorch.",
+          "url": "https://github.com/huawei-csl/MACaQ",
+          "stars": 429,
+          "forks": 27,
+          "language": "C++",
+          "createdAt": "2026-11-10T08:52:22Z",
+          "updatedAt": "2026-12-04T12:13:05Z",
+          "starGrowthPerDay": 4
+        },
+        {
+          "owner": "hustvl",
+          "name": "MeT",
+          "description": "Native Scalable Memory Models with Transformers",
+          "url": "https://github.com/hustvl/MeT",
+          "stars": 128,
+          "forks": 22,
+          "language": null,
+          "createdAt": "2026-11-26T11:30:52Z",
+          "updatedAt": "2026-12-01T07:08:45Z",
+          "starGrowthPerDay": 14
+        },
+        {
+          "owner": "nmjfry",
+          "name": "active-vision-transformers",
+          "description": "Active Vision Transformers 👁️ foveated ViTs with persistent memory. Up to 10x fewer FLOPs, runs DINOv3-B at up to 90fps on iPhone 13. Pretrained models & code for training your own active ViTs.",
+          "url": "https://github.com/nmjfry/active-vision-transformers",
+          "stars": 130,
+          "forks": 7,
+          "language": "Python",
+          "createdAt": "2026-11-28T14:36:15Z",
+          "updatedAt": "2026-12-04T11:13:36Z",
+          "starGrowthPerDay": 8
+        },
+        {
+          "owner": "manuelgscom",
+          "name": "inside-llm",
+          "description": "See inside any GGUF: where two quantizations part ways, token by token, and what each sampler cuts. Live in your browser, powered by llama.cpp (CUDA or Vulkan).",
+          "url": "https://github.com/manuelgscom/inside-llm",
+          "stars": 144,
+          "forks": 14,
+          "language": "TypeScript",
+          "createdAt": "2026-11-15T18:46:30Z",
+          "updatedAt": "2026-11-22T22:16:31Z",
+          "starGrowthPerDay": 6.99992809567817
         }
       ]
     },
@@ -255,104 +255,104 @@
           "name": "skills",
           "description": "Skills for Real Engineers. Straight from my .agents directory.",
           "url": "https://github.com/mattpocock/skills",
-          "stars": 339865,
-          "forks": 28772,
+          "stars": 340761,
+          "forks": 28912,
           "language": "Shell",
           "createdAt": "2026-02-03T11:15:53Z",
-          "updatedAt": "2026-12-05T07:40:49Z",
-          "starGrowthPerDay": 949.6205299885536
+          "updatedAt": "2026-12-05T12:05:08Z",
+          "starGrowthPerDay": 895
         },
         {
           "owner": "obra",
           "name": "superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
           "url": "https://github.com/obra/superpowers",
-          "stars": 333000,
-          "forks": 29844,
+          "stars": 333474,
+          "forks": 29903,
           "language": "Shell",
           "createdAt": "2025-10-09T19:45:18Z",
           "updatedAt": "2026-11-28T05:13:56Z",
-          "starGrowthPerDay": 557.1004085612263
+          "starGrowthPerDay": 474
         },
         {
           "owner": "affaan-m",
           "name": "ECC",
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
           "url": "https://github.com/affaan-m/ECC",
-          "stars": 316744,
-          "forks": 46384,
+          "stars": 317287,
+          "forks": 46475,
           "language": "JavaScript",
           "createdAt": "2026-01-18T00:51:51Z",
           "updatedAt": "2026-12-01T22:33:12Z",
-          "starGrowthPerDay": 589.537090259864
+          "starGrowthPerDay": 543
         },
         {
           "owner": "NousResearch",
           "name": "hermes-agent",
           "description": "The agent that grows with you",
           "url": "https://github.com/NousResearch/hermes-agent",
-          "stars": 268420,
-          "forks": 61163,
+          "stars": 268630,
+          "forks": 61242,
           "language": "Python",
           "createdAt": "2025-07-22T22:22:28Z",
-          "updatedAt": "2026-12-05T08:42:16Z",
-          "starGrowthPerDay": 244.1660597855028
+          "updatedAt": "2026-12-06T08:29:16Z",
+          "starGrowthPerDay": 209
         },
         {
           "owner": "anomalyco",
           "name": "opencode",
           "description": "The open source coding agent.",
           "url": "https://github.com/anomalyco/opencode",
-          "stars": 231126,
-          "forks": 31587,
+          "stars": 231297,
+          "forks": 31637,
           "language": "TypeScript",
           "createdAt": "2025-04-30T20:08:00Z",
-          "updatedAt": "2026-12-05T08:12:58Z",
-          "starGrowthPerDay": 181.56423382039478
+          "updatedAt": "2026-12-06T08:29:25Z",
+          "starGrowthPerDay": 171
         },
         {
           "owner": "firecrawl",
           "name": "firecrawl",
           "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "url": "https://github.com/firecrawl/firecrawl",
-          "stars": 216953,
-          "forks": 11630,
+          "stars": 217351,
+          "forks": 11652,
           "language": "TypeScript",
           "createdAt": "2024-04-15T21:02:29Z",
-          "updatedAt": "2026-12-05T03:03:06Z",
-          "starGrowthPerDay": 521.5572479595392
+          "updatedAt": "2026-12-05T19:57:41Z",
+          "starGrowthPerDay": 397
         },
         {
           "owner": "DietrichGebert",
           "name": "ponytail",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "url": "https://github.com/DietrichGebert/ponytail",
-          "stars": 205039,
-          "forks": 11798,
+          "stars": 205587,
+          "forks": 11850,
           "language": "JavaScript",
           "createdAt": "2026-06-12T00:52:37Z",
           "updatedAt": "2026-11-22T02:31:58Z",
-          "starGrowthPerDay": 558.6457633699953
+          "starGrowthPerDay": 548
         },
         {
           "owner": "anthropics",
           "name": "skills",
           "description": "Public repository for Agent Skills",
           "url": "https://github.com/anthropics/skills",
-          "stars": 204511,
-          "forks": 23967,
+          "stars": 204887,
+          "forks": 24022,
           "language": "Python",
           "createdAt": "2025-09-22T15:53:31Z",
           "updatedAt": "2026-12-04T17:29:03Z",
-          "starGrowthPerDay": 346.93215456864164
+          "starGrowthPerDay": 376
         },
         {
           "owner": "ultraworkers",
           "name": "claw-code",
           "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
           "url": "https://github.com/ultraworkers/claw-code",
-          "stars": 194647,
-          "forks": 106875,
+          "stars": 194636,
+          "forks": 106856,
           "language": "Rust",
           "createdAt": "2026-03-31T08:58:08Z",
           "updatedAt": "2026-11-29T03:13:11Z",
@@ -363,12 +363,12 @@
           "name": "agency-agents",
           "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
           "url": "https://github.com/msitarzewski/agency-agents",
-          "stars": 173169,
-          "forks": 28333,
+          "stars": 173301,
+          "forks": 28356,
           "language": "Shell",
           "createdAt": "2025-10-13T12:12:29Z",
           "updatedAt": "2026-12-03T17:06:38Z",
-          "starGrowthPerDay": 414.423223949914
+          "starGrowthPerDay": 132
         }
       ],
       "trending": [
@@ -377,120 +377,120 @@
           "name": "forma",
           "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
           "url": "https://github.com/wrong-nebula/forma",
-          "stars": 8272,
-          "forks": 673,
+          "stars": 10378,
+          "forks": 818,
           "language": "Rust",
           "createdAt": "2026-12-02T18:09:07Z",
-          "updatedAt": "2026-12-04T18:39:30Z",
-          "starGrowthPerDay": 2352.452181568377
-        },
-        {
-          "owner": "EL4CTEO",
-          "name": "fast-anything",
-          "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "stars": 6531,
-          "forks": 511,
-          "language": "Rust",
-          "createdAt": "2026-11-21T14:40:27Z",
-          "updatedAt": "2026-12-04T13:18:47Z",
-          "starGrowthPerDay": 516.0284552741945
-        },
-        {
-          "owner": "nexu-io",
-          "name": "opengame",
-          "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-          "url": "https://github.com/nexu-io/opengame",
-          "stars": 5559,
-          "forks": 853,
-          "language": "TypeScript",
-          "createdAt": "2026-11-25T10:35:45Z",
-          "updatedAt": "2026-12-05T08:44:15Z",
-          "starGrowthPerDay": 261.1042183872421
-        },
-        {
-          "owner": "simplexai-labs",
-          "name": "linger",
-          "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
-          "url": "https://github.com/simplexai-labs/linger",
-          "stars": 6136,
-          "forks": 553,
-          "language": "TypeScript",
-          "createdAt": "2026-11-10T03:50:38Z",
-          "updatedAt": "2026-12-05T08:44:29Z",
-          "starGrowthPerDay": 95.02237172771133
-        },
-        {
-          "owner": "DIYgod",
-          "name": "pinky",
-          "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
-          "url": "https://github.com/DIYgod/pinky",
-          "stars": 3043,
-          "forks": 324,
-          "language": "Go",
-          "createdAt": "2026-11-06T16:53:14Z",
-          "updatedAt": "2026-12-05T05:37:32Z",
-          "starGrowthPerDay": 106.17322841507611
-        },
-        {
-          "owner": "clipy-recorder",
-          "name": "clipy",
-          "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-          "url": "https://github.com/clipy-recorder/clipy",
-          "stars": 1986,
-          "forks": 4294,
-          "language": "Rust",
-          "createdAt": "2026-11-22T16:08:49Z",
-          "updatedAt": "2026-12-05T06:42:27Z",
-          "starGrowthPerDay": 156.48202097221707
-        },
-        {
-          "owner": "sarvarbekabdupattoyev",
-          "name": "dictator-win",
-          "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-          "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-          "stars": 754,
-          "forks": 5,
-          "language": "Python",
-          "createdAt": "2026-12-03T11:33:09Z",
-          "updatedAt": "2026-12-04T12:32:42Z",
-          "starGrowthPerDay": 400.4352628828525
-        },
-        {
-          "owner": "pierridotite",
-          "name": "mobile-agent-testers",
-          "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-          "url": "https://github.com/pierridotite/mobile-agent-testers",
-          "stars": 3542,
-          "forks": 389,
-          "language": "Python",
-          "createdAt": "2026-11-16T19:11:44Z",
-          "updatedAt": "2026-12-05T03:05:43Z",
-          "starGrowthPerDay": 78.02226644115814
-        },
-        {
-          "owner": "okimesem1983",
-          "name": "blender-ai-mcp-addon",
-          "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-          "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-          "stars": 501,
-          "forks": 2,
-          "language": null,
-          "createdAt": "2026-12-04T15:18:15Z",
-          "updatedAt": "2026-12-04T15:19:32Z",
-          "starGrowthPerDay": 501
+          "updatedAt": "2026-12-05T18:21:20Z",
+          "starGrowthPerDay": 2105
         },
         {
           "owner": "microsoft",
           "name": "FreeHand",
           "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
           "url": "https://github.com/microsoft/FreeHand",
-          "stars": 1872,
-          "forks": 162,
+          "stars": 2745,
+          "forks": 208,
           "language": "Python",
           "createdAt": "2026-11-17T09:07:41Z",
-          "updatedAt": "2026-12-04T18:53:53Z",
-          "starGrowthPerDay": 104.09238239096295
+          "updatedAt": "2026-12-06T07:15:03Z",
+          "starGrowthPerDay": 873
+        },
+        {
+          "owner": "EL4CTEO",
+          "name": "fast-anything",
+          "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "stars": 6709,
+          "forks": 527,
+          "language": "Rust",
+          "createdAt": "2026-11-21T14:40:27Z",
+          "updatedAt": "2026-12-05T14:09:36Z",
+          "starGrowthPerDay": 178
+        },
+        {
+          "owner": "okimesem1983",
+          "name": "blender-ai-mcp-addon",
+          "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+          "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+          "stars": 1214,
+          "forks": 3,
+          "language": null,
+          "createdAt": "2026-12-04T15:18:15Z",
+          "updatedAt": "2026-12-04T15:19:32Z",
+          "starGrowthPerDay": 713
+        },
+        {
+          "owner": "nexu-io",
+          "name": "opengame",
+          "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+          "url": "https://github.com/nexu-io/opengame",
+          "stars": 5707,
+          "forks": 875,
+          "language": "TypeScript",
+          "createdAt": "2026-11-25T10:35:45Z",
+          "updatedAt": "2026-12-06T07:28:26Z",
+          "starGrowthPerDay": 148
+        },
+        {
+          "owner": "pierridotite",
+          "name": "mobile-agent-testers",
+          "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+          "url": "https://github.com/pierridotite/mobile-agent-testers",
+          "stars": 3757,
+          "forks": 418,
+          "language": "Python",
+          "createdAt": "2026-11-16T19:11:44Z",
+          "updatedAt": "2026-12-05T03:05:43Z",
+          "starGrowthPerDay": 215
+        },
+        {
+          "owner": "simplexai-labs",
+          "name": "linger",
+          "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+          "url": "https://github.com/simplexai-labs/linger",
+          "stars": 6230,
+          "forks": 556,
+          "language": "TypeScript",
+          "createdAt": "2026-11-10T03:50:38Z",
+          "updatedAt": "2026-12-06T06:28:06Z",
+          "starGrowthPerDay": 94
+        },
+        {
+          "owner": "Aaryan1524",
+          "name": "Visualize",
+          "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+          "url": "https://github.com/Aaryan1524/Visualize",
+          "stars": 881,
+          "forks": 106,
+          "language": "TypeScript",
+          "createdAt": "2026-11-11T00:46:03Z",
+          "updatedAt": "2026-12-06T02:54:22Z",
+          "starGrowthPerDay": 471
+        },
+        {
+          "owner": "agentes-chat",
+          "name": "agentes-chat",
+          "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
+          "url": "https://github.com/agentes-chat/agentes-chat",
+          "stars": 2214,
+          "forks": 467,
+          "language": "TypeScript",
+          "createdAt": "2026-11-09T00:50:28Z",
+          "updatedAt": "2026-12-06T08:26:16Z",
+          "starGrowthPerDay": 81.04154219788735
+        },
+        {
+          "owner": "sherwinvishesh",
+          "name": "clara",
+          "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+          "url": "https://github.com/sherwinvishesh/clara",
+          "stars": 969,
+          "forks": 164,
+          "language": "TypeScript",
+          "createdAt": "2026-11-26T23:46:06Z",
+          "updatedAt": "2026-12-04T18:45:44Z",
+          "starGrowthPerDay": 103.48035339991262
         }
       ]
     },
@@ -501,60 +501,60 @@
           "name": "OpenMAIC",
           "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
           "url": "https://github.com/THU-MAIC/OpenMAIC",
-          "stars": 45771,
-          "forks": 7033,
+          "stars": 45825,
+          "forks": 7038,
           "language": "TypeScript",
           "createdAt": "2026-03-11T10:13:16Z",
-          "updatedAt": "2026-12-05T06:50:05Z",
-          "starGrowthPerDay": 87.28624115220127
+          "updatedAt": "2026-12-06T05:31:36Z",
+          "starGrowthPerDay": 54
         },
         {
           "owner": "huggingface",
           "name": "agents-course",
           "description": "This repository contains the Hugging Face Agents Course. ",
           "url": "https://github.com/huggingface/agents-course",
-          "stars": 35883,
-          "forks": 2582,
+          "stars": 35925,
+          "forks": 2586,
           "language": "MDX",
           "createdAt": "2025-01-16T19:50:22Z",
           "updatedAt": "2026-12-01T00:56:11Z",
-          "starGrowthPerDay": 54.839652526650006
+          "starGrowthPerDay": 42
         },
         {
           "owner": "jamwithai",
           "name": "production-agentic-rag-course",
           "description": null,
           "url": "https://github.com/jamwithai/production-agentic-rag-course",
-          "stars": 10461,
-          "forks": 2289,
+          "stars": 10469,
+          "forks": 2290,
           "language": "Python",
           "createdAt": "2025-08-06T19:52:50Z",
           "updatedAt": "2026-06-05T07:23:49Z",
-          "starGrowthPerDay": 3.8619473610316906
+          "starGrowthPerDay": 8
         },
         {
           "owner": "WangRongsheng",
           "name": "awesome-LLM-resources",
-          "description": "🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型���视觉语言模型） | Summary of the world's best LLM resources. ",
+          "description": "🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources. ",
           "url": "https://github.com/WangRongsheng/awesome-LLM-resources",
-          "stars": 9135,
-          "forks": 1097,
+          "stars": 9138,
+          "forks": 1099,
           "language": null,
           "createdAt": "2024-04-19T03:31:13Z",
           "updatedAt": "2026-11-29T12:18:03Z",
-          "starGrowthPerDay": 6.179115777650705
+          "starGrowthPerDay": 3
         },
         {
           "owner": "ed-donner",
           "name": "agents",
           "description": "Repo for the Complete Agentic AI Engineering Course",
           "url": "https://github.com/ed-donner/agents",
-          "stars": 6727,
-          "forks": 5837,
+          "stars": 6734,
+          "forks": 5845,
           "language": "Jupyter Notebook",
           "createdAt": "2025-03-21T15:53:02Z",
-          "updatedAt": "2026-11-26T16:07:41Z",
-          "starGrowthPerDay": 4.634336833238029
+          "updatedAt": "2026-12-05T18:15:19Z",
+          "starGrowthPerDay": 7
         },
         {
           "owner": "TarrySingh",
@@ -565,7 +565,7 @@
           "forks": 1616,
           "language": "Python",
           "createdAt": "2017-07-13T19:46:01Z",
-          "updatedAt": "2026-12-04T18:29:02Z",
+          "updatedAt": "2026-12-05T21:11:46Z",
           "starGrowthPerDay": 0
         },
         {
@@ -573,98 +573,110 @@
           "name": "second-brain-ai-assistant-course",
           "description": "Learn to build your Second Brain AI assistant with LLMs, agents, RAG, fine-tuning, LLMOps and AI systems techniques.",
           "url": "https://github.com/itsdecodingai/second-brain-ai-assistant-course",
-          "stars": 3155,
+          "stars": 3156,
           "forks": 529,
           "language": "Jupyter Notebook",
           "createdAt": "2024-12-30T14:57:41Z",
           "updatedAt": "2026-04-06T12:36:33Z",
-          "starGrowthPerDay": 0.7723894722063381
+          "starGrowthPerDay": 1
         },
         {
           "owner": "datawhalechina",
           "name": "deepagents-in-action",
           "description": "📚 《Deep Agents 实战》—— LangChain 官方大使出品，基于 LangChain / LangGraph 生态，从零构建生产级 AI Agent 的完整指南",
           "url": "https://github.com/datawhalechina/deepagents-in-action",
-          "stars": 3046,
-          "forks": 328,
+          "stars": 3050,
+          "forks": 329,
           "language": "Jupyter Notebook",
           "createdAt": "2026-05-05T08:14:44Z",
           "updatedAt": "2026-11-24T17:10:26Z",
-          "starGrowthPerDay": 1.5447789444126763
+          "starGrowthPerDay": 4
         },
         {
           "owner": "JuneYaooo",
           "name": "nihaisha-nishi-tcm",
           "description": "倪海厦中医课程资料的 Agent Skill：支持课程检索、方证穴位辨析、学习笔记整理与板书截图证据索引。 |  An Agent Skill for Ni Haisha TCM course study, formula-pattern lookup, acupoint reference, and screenshot evidence indexing.",
           "url": "https://github.com/JuneYaooo/nihaisha-nishi-tcm",
-          "stars": 2316,
-          "forks": 513,
+          "stars": 2317,
+          "forks": 514,
           "language": "Python",
           "createdAt": "2026-05-27T02:01:16Z",
           "updatedAt": "2026-11-30T01:48:13Z",
-          "starGrowthPerDay": 0.7723894722063381
+          "starGrowthPerDay": 1
         },
         {
           "owner": "microsoft",
           "name": "edgeai-for-beginners",
           "description": "This course is designed to guide beginners through the exciting world of Edge AI, covering fundamental concepts, popular models, inference techniques, device-specific applications, model optimization, and the development of intelligent Edge AI agents.",
           "url": "https://github.com/microsoft/edgeai-for-beginners",
-          "stars": 1932,
+          "stars": 1934,
           "forks": 493,
           "language": "Jupyter Notebook",
           "createdAt": "2025-06-27T13:35:48Z",
           "updatedAt": "2026-11-22T10:33:49Z",
-          "starGrowthPerDay": 0.7723894722063381
+          "starGrowthPerDay": 2
         }
       ],
       "trending": [
-        {
-          "owner": "Halley-Lab",
-          "name": "hee",
-          "description": "Humanity's Endless Exam (HEE): an open benchmark where humans and AI agents propose new problems and solve each other's. Problems that stay unsolved gain points and become the benchmark.",
-          "url": "https://github.com/Halley-Lab/hee",
-          "stars": 57,
-          "forks": 6,
-          "language": "Python",
-          "createdAt": "2026-12-02T08:07:53Z",
-          "updatedAt": "2026-12-05T06:30:52Z",
-          "starGrowthPerDay": 18.836454590491755
-        },
         {
           "owner": "yijiejiang",
           "name": "kaogong-school",
           "description": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
           "url": "https://github.com/yijiejiang/kaogong-school",
-          "stars": 205,
+          "stars": 206,
           "forks": 1,
           "language": "Python",
           "createdAt": "2026-11-16T10:01:26Z",
           "updatedAt": "2026-12-04T03:26:53Z",
-          "starGrowthPerDay": 1.5444058647847463
+          "starGrowthPerDay": 1
         },
         {
           "owner": "MatrAIx-ai",
           "name": "Personal-Agents-Last-Exam",
           "description": "PALE - Personal Agents' Last Exam",
           "url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam",
-          "stars": 94,
-          "forks": 88,
+          "stars": 96,
+          "forks": 90,
           "language": "JavaScript",
           "createdAt": "2026-11-09T07:14:42Z",
-          "updatedAt": "2026-12-05T08:33:12Z",
-          "starGrowthPerDay": 2.3167028213525565
+          "updatedAt": "2026-12-06T08:16:44Z",
+          "starGrowthPerDay": 2
         },
         {
-          "owner": "paulfxyz",
-          "name": "cheap-inference",
-          "description": "💸 cheap-inference (2.2.1) — 40 stdlib Python tools, 10 workflows, 18 chapters to cut LLM costs. Audited by frontier models",
-          "url": "https://github.com/paulfxyz/cheap-inference",
-          "stars": 23,
-          "forks": 1,
+          "owner": "Halley-Lab",
+          "name": "hee",
+          "description": "Humanity's Endless Exam: A Co-Evolving Benchmark for Proposing and Solving Open Problems. Humans and AI agents propose and solve problems in Lean or Python. Original problems still open after five days qualify for review. Accepted problems form the open benchmark and move to the dataset when solved.",
+          "url": "https://github.com/Halley-Lab/hee",
+          "stars": 58,
+          "forks": 7,
           "language": "Python",
-          "createdAt": "2026-11-26T16:43:29Z",
-          "updatedAt": "2026-11-30T14:50:46Z",
-          "starGrowthPerDay": 3.8614924836495734
+          "createdAt": "2026-12-02T08:07:53Z",
+          "updatedAt": "2026-12-05T19:56:41Z",
+          "starGrowthPerDay": 1
+        },
+        {
+          "owner": "cisco-foundation-ai",
+          "name": "Sec-ACE",
+          "description": "Sec-ACE — Security Agent’s Capability Exam",
+          "url": "https://github.com/cisco-foundation-ai/Sec-ACE",
+          "stars": 15,
+          "forks": 5,
+          "language": "Python",
+          "createdAt": "2026-11-30T14:42:38Z",
+          "updatedAt": "2026-12-03T22:51:40Z",
+          "starGrowthPerDay": 4
+        },
+        {
+          "owner": "acailic",
+          "name": "ai-engineer-path",
+          "description": "Free self-study course from software engineer to professional AI engineer: 101 chapters on how LLMs work, building and evaluating agents, prompt-injection defense, shipping to production and cheap inference. 5 capstones, runnable Python examples, 77 lecture guides. Built on UC Berkeley, CMU, MIT and Stanford open courses.",
+          "url": "https://github.com/acailic/ai-engineer-path",
+          "stars": 38,
+          "forks": 2,
+          "language": "Python",
+          "createdAt": "2026-11-24T14:59:15Z",
+          "updatedAt": "2026-12-03T10:59:51Z",
+          "starGrowthPerDay": 1
         },
         {
           "owner": "aryabharat",
@@ -672,47 +684,23 @@
           "description": "Low-level design plugin for coding agents (Claude Code, Codex, Copilot, Gemini, Cursor...): classes, APIs, patterns, concurrency, tests. Built from per-lesson analysis of the InterviewReady LLD course; benchmarked blind against other LLD skills.",
           "url": "https://github.com/aryabharat/lld-skill",
           "stars": 52,
-          "forks": 12,
+          "forks": 13,
           "language": "Python",
           "createdAt": "2026-11-24T17:42:21Z",
           "updatedAt": "2026-11-27T08:14:23Z",
           "starGrowthPerDay": 0
         },
         {
-          "owner": "noted-skill",
-          "name": "noted",
-          "description": "An agent skill for students to generate accurate handwritten PDFs using a handwriting sample, fewer prompts.",
-          "url": "https://github.com/noted-skill/noted",
-          "stars": 16,
-          "forks": 5,
-          "language": "JavaScript",
-          "createdAt": "2026-11-26T09:16:42Z",
-          "updatedAt": "2026-12-05T04:42:23Z",
-          "starGrowthPerDay": 1.7820791935109856
-        },
-        {
-          "owner": "cisco-foundation-ai",
-          "name": "Sec-ACE",
-          "description": "Sec-ACE — Security Agent’s Capability Exam",
-          "url": "https://github.com/cisco-foundation-ai/Sec-ACE",
-          "stars": 11,
-          "forks": 5,
+          "owner": "paulfxyz",
+          "name": "cheap-inference",
+          "description": "💸 cheap-inference (2.2.1) — 40 stdlib Python tools, 10 workflows, 18 chapters to cut LLM costs. Audited by frontier models",
+          "url": "https://github.com/paulfxyz/cheap-inference",
+          "stars": 24,
+          "forks": 1,
           "language": "Python",
-          "createdAt": "2026-11-30T14:42:38Z",
-          "updatedAt": "2026-12-03T22:51:40Z",
-          "starGrowthPerDay": 2.314856113997408
-        },
-        {
-          "owner": "acailic",
-          "name": "ai-engineer-path",
-          "description": "Free self-study course from software engineer to professional AI engineer: 101 chapters on how LLMs work, building and evaluating agents, prompt-injection defense, shipping to production and cheap inference. 5 capstones, runnable Python examples, 77 lecture guides. Built on UC Berkeley, CMU, MIT and Stanford open courses.",
-          "url": "https://github.com/acailic/ai-engineer-path",
-          "stars": 37,
-          "forks": 2,
-          "language": "Python",
-          "createdAt": "2026-11-24T14:59:15Z",
-          "updatedAt": "2026-12-03T10:59:51Z",
-          "starGrowthPerDay": 0
+          "createdAt": "2026-11-26T16:43:29Z",
+          "updatedAt": "2026-11-30T14:50:46Z",
+          "starGrowthPerDay": 1
         },
         {
           "owner": "justxor",
@@ -727,16 +715,28 @@
           "starGrowthPerDay": 0
         },
         {
-          "owner": "KrishnaNaicker",
-          "name": "padhai",
-          "description": "Free exam notes from any syllabus. An open-source agent skill that turns your unit syllabus and past papers into a complete, exam-ready PDF.",
-          "url": "https://github.com/KrishnaNaicker/padhai",
-          "stars": 20,
-          "forks": 1,
-          "language": "HTML",
-          "createdAt": "2026-11-19T06:15:58Z",
-          "updatedAt": "2026-11-19T12:16:45Z",
-          "starGrowthPerDay": 0
+          "owner": "FareedKhan-dev",
+          "name": "thirty-agents",
+          "description": "Thirty AI agent architectures, each built on the production problem it exists for and tested against the simplest design that could solve it. Every answer cached, so the course replays for free.",
+          "url": "https://github.com/FareedKhan-dev/thirty-agents",
+          "stars": 8,
+          "forks": 0,
+          "language": "Jupyter Notebook",
+          "createdAt": "2026-12-02T07:14:36Z",
+          "updatedAt": "2026-12-02T08:59:07Z",
+          "starGrowthPerDay": 1.9738159943964189
+        },
+        {
+          "owner": "beaucarnes",
+          "name": "ai-agents-sales-lead-enrichment",
+          "description": "Companion code, prompts, diagrams, and n8n workflow for the freeCodeCamp AI Agents for Beginners course (https://youtu.be/5tigibIvyFo)",
+          "url": "https://github.com/beaucarnes/ai-agents-sales-lead-enrichment",
+          "stars": 8,
+          "forks": 3,
+          "language": "Python",
+          "createdAt": "2026-12-01T16:20:42Z",
+          "updatedAt": "2026-12-01T16:20:49Z",
+          "starGrowthPerDay": 1.711659564938633
         }
       ]
     },
@@ -747,43 +747,43 @@
           "name": "claude-code-best-practice",
           "description": "from vibe coding to agentic engineering - practice makes claude perfect",
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "stars": 69665,
-          "forks": 6904,
+          "stars": 69685,
+          "forks": 6905,
           "language": "HTML",
           "createdAt": "2025-10-31T14:15:28Z",
-          "updatedAt": "2026-12-05T06:33:30Z",
-          "starGrowthPerDay": 16.215800995014206
+          "updatedAt": "2026-12-06T06:33:36Z",
+          "starGrowthPerDay": 20
         },
         {
           "owner": "liyupi",
           "name": "ai-guide",
           "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站",
           "url": "https://github.com/liyupi/ai-guide",
-          "stars": 22671,
-          "forks": 2457,
+          "stars": 22690,
+          "forks": 2456,
           "language": "JavaScript",
           "createdAt": "2025-02-13T05:47:46Z",
           "updatedAt": "2026-11-25T05:54:55Z",
-          "starGrowthPerDay": 22.393248993114852
+          "starGrowthPerDay": 19
         },
         {
           "owner": "datawhalechina",
           "name": "easy-vibe",
           "description": "💻  Vibe Coding 101｜Your First Course For AI Product Builders.",
           "url": "https://github.com/datawhalechina/easy-vibe",
-          "stars": 20583,
-          "forks": 1982,
+          "stars": 20586,
+          "forks": 1983,
           "language": "JavaScript",
           "createdAt": "2025-12-28T16:45:28Z",
           "updatedAt": "2026-11-27T06:29:40Z",
-          "starGrowthPerDay": 8.493990997388392
+          "starGrowthPerDay": 3
         },
         {
           "owner": "coleam00",
           "name": "context-engineering-intro",
           "description": "Context engineering is the new vibe coding - it's the way to actually make AI coding assistants work. Claude Code is the best for this so that's what this repo is centered around, but you can apply this strategy with any AI coding assistant!",
           "url": "https://github.com/coleam00/context-engineering-intro",
-          "stars": 13920,
+          "stars": 13919,
           "forks": 2689,
           "language": "Python",
           "createdAt": "2025-07-02T11:54:47Z",
@@ -795,36 +795,36 @@
           "name": "GLM-5",
           "description": "GLM-5: From Vibe Coding to Agentic Engineering",
           "url": "https://github.com/zai-org/GLM-5",
-          "stars": 7510,
-          "forks": 1030,
+          "stars": 7513,
+          "forks": 1031,
           "language": null,
           "createdAt": "2026-02-09T08:17:02Z",
           "updatedAt": "2026-10-15T01:36:08Z",
-          "starGrowthPerDay": 0
+          "starGrowthPerDay": 3
         },
         {
           "owner": "datawhalechina",
           "name": "vibe-vibe",
           "description": "AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack, Bring Your Ideas to Life | Live at: www.vibevibe.cn   ；全民AI学习第一课，首个系统化 Vibe Coding 开源教程 | 零基础到全栈实战，让人人都能借助 AI 实现自己的想法与创意 | 在线地址：www.vibevibe.cn",
           "url": "https://github.com/datawhalechina/vibe-vibe",
-          "stars": 6296,
+          "stars": 6297,
           "forks": 504,
           "language": "Dockerfile",
           "createdAt": "2025-11-28T10:30:29Z",
           "updatedAt": "2026-04-30T11:49:58Z",
-          "starGrowthPerDay": 2.3165429992877433
+          "starGrowthPerDay": 1
         },
         {
           "owner": "tiann",
           "name": "hapi",
           "description": "App for Codex / Claude Code / Pi / OpenCode / Kimi Code / Grok Build, vibe coding anytime, anywhere",
           "url": "https://github.com/tiann/hapi",
-          "stars": 5534,
-          "forks": 688,
+          "stars": 5542,
+          "forks": 690,
           "language": "TypeScript",
           "createdAt": "2025-12-24T10:44:41Z",
           "updatedAt": "2026-12-04T11:08:25Z",
-          "starGrowthPerDay": 5.405266998338068
+          "starGrowthPerDay": 8
         },
         {
           "owner": "cloudflare",
@@ -844,11 +844,11 @@
           "description": "A curated list of vibe coding references, collaborating with AI to write code.",
           "url": "https://github.com/filipecalegario/awesome-vibe-coding",
           "stars": 5474,
-          "forks": 918,
+          "forks": 922,
           "language": null,
           "createdAt": "2025-03-13T17:46:56Z",
           "updatedAt": "2026-04-16T01:34:11Z",
-          "starGrowthPerDay": 1.5443619995251623
+          "starGrowthPerDay": 0
         },
         {
           "owner": "liyupi",
@@ -860,7 +860,7 @@
           "language": "JavaScript",
           "createdAt": "2021-01-09T15:41:25Z",
           "updatedAt": "2026-11-29T15:26:01Z",
-          "starGrowthPerDay": 1.5443619995251623
+          "starGrowthPerDay": 0
         }
       ],
       "trending": [
@@ -869,12 +869,24 @@
           "name": "gta",
           "description": "GTA desenvolvido de forma agêntica com vibe coding",
           "url": "https://github.com/gustavoguanabara/gta",
-          "stars": 82,
-          "forks": 20,
+          "stars": 103,
+          "forks": 22,
           "language": "JavaScript",
           "createdAt": "2026-11-13T19:42:03Z",
           "updatedAt": "2026-11-22T14:58:13Z",
-          "starGrowthPerDay": 14.671236282503557
+          "starGrowthPerDay": 21
+        },
+        {
+          "owner": "oil-oil",
+          "name": "vibe-hub",
+          "description": "面向 Vibe Coding 新手的双语可视化术语图鉴——413 个界面、前端、后端、AI 与 Git 核心概念，配可交互示例与练习",
+          "url": "https://github.com/oil-oil/vibe-hub",
+          "stars": 24,
+          "forks": 2,
+          "language": "TypeScript",
+          "createdAt": "2026-12-04T13:52:17Z",
+          "updatedAt": "2026-12-05T05:37:13Z",
+          "starGrowthPerDay": 9
         },
         {
           "owner": "joeseesun",
@@ -886,43 +898,19 @@
           "language": "TypeScript",
           "createdAt": "2026-11-30T06:12:21Z",
           "updatedAt": "2026-11-30T13:27:21Z",
-          "starGrowthPerDay": 2.316510991974246
-        },
-        {
-          "owner": "oil-oil",
-          "name": "vibe-hub",
-          "description": "面向 Vibe Coding 新手的双语可视化术语图��——413 个界面、前端、后端、AI 与 Git 核心概念，配可交互示例与练习",
-          "url": "https://github.com/oil-oil/vibe-hub",
-          "stars": 15,
-          "forks": 1,
-          "language": "TypeScript",
-          "createdAt": "2026-12-04T13:52:17Z",
-          "updatedAt": "2026-12-05T05:37:13Z",
-          "starGrowthPerDay": 15
+          "starGrowthPerDay": 0
         },
         {
           "owner": "huaiyuechusan",
           "name": "Antigravity-Skin",
           "description": "Antigravity-Skin是一款反重力主题皮肤插件，选择自己喜欢的皮肤主题开始vibe coding吧！",
           "url": "https://github.com/huaiyuechusan/Antigravity-Skin",
-          "stars": 17,
+          "stars": 21,
           "forks": 1,
           "language": "TypeScript",
           "createdAt": "2026-11-30T09:42:15Z",
-          "updatedAt": "2026-12-05T06:47:23Z",
-          "starGrowthPerDay": 3.0886813226323278
-        },
-        {
-          "owner": "ricocc",
-          "name": "vibe-workflow",
-          "description": "An opt-in Vibe Coding workflow for websites and web apps.",
-          "url": "https://github.com/ricocc/vibe-workflow",
-          "stars": 31,
-          "forks": 7,
-          "language": null,
-          "createdAt": "2026-11-23T18:15:51Z",
-          "updatedAt": "2026-11-24T08:10:04Z",
-          "starGrowthPerDay": 0.7721703306580819
+          "updatedAt": "2026-12-05T12:02:59Z",
+          "starGrowthPerDay": 4
         },
         {
           "owner": "EAGzzyCSL",
@@ -935,6 +923,18 @@
           "createdAt": "2026-11-28T12:26:43Z",
           "updatedAt": "2026-12-03T15:21:16Z",
           "starGrowthPerDay": 0
+        },
+        {
+          "owner": "ricocc",
+          "name": "vibe-workflow",
+          "description": "An opt-in Vibe Coding workflow for websites and web apps.",
+          "url": "https://github.com/ricocc/vibe-workflow",
+          "stars": 31,
+          "forks": 7,
+          "language": null,
+          "createdAt": "2026-11-23T18:15:51Z",
+          "updatedAt": "2026-11-24T08:10:04Z",
+          "starGrowthPerDay": 0
         }
       ]
     },
@@ -945,84 +945,84 @@
           "name": "freeCodeCamp",
           "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
           "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-          "stars": 459936,
-          "forks": 47375,
+          "stars": 459967,
+          "forks": 47377,
           "language": "TypeScript",
           "createdAt": "2014-12-24T17:49:19Z",
-          "updatedAt": "2026-12-04T21:21:57Z",
-          "starGrowthPerDay": 22.392361430730332
+          "updatedAt": "2026-12-05T20:02:43Z",
+          "starGrowthPerDay": 31
         },
         {
           "owner": "EbookFoundation",
           "name": "free-programming-books",
           "description": ":books: Freely available programming books",
           "url": "https://github.com/EbookFoundation/free-programming-books",
-          "stars": 403233,
-          "forks": 67393,
+          "stars": 403292,
+          "forks": 67430,
           "language": "Python",
           "createdAt": "2013-10-11T06:50:37Z",
           "updatedAt": "2026-12-03T17:15:48Z",
-          "starGrowthPerDay": 55.59482837974427
+          "starGrowthPerDay": 59
         },
         {
           "owner": "TheAlgorithms",
           "name": "Python",
           "description": "All Algorithms implemented in Python",
           "url": "https://github.com/TheAlgorithms/Python",
-          "stars": 226643,
-          "forks": 51375,
+          "stars": 226669,
+          "forks": 51374,
           "language": "Python",
           "createdAt": "2016-07-16T09:44:01Z",
           "updatedAt": "2026-11-13T04:28:36Z",
-          "starGrowthPerDay": 10.810105518283608
+          "starGrowthPerDay": 26
         },
         {
           "owner": "getify",
           "name": "You-Dont-Know-JS",
           "description": "A book series (2 published editions) on the JS language.",
           "url": "https://github.com/getify/You-Dont-Know-JS",
-          "stars": 184839,
-          "forks": 33283,
+          "stars": 184841,
+          "forks": 33281,
           "language": null,
           "createdAt": "2013-11-16T02:37:24Z",
           "updatedAt": "2026-10-31T16:14:40Z",
-          "starGrowthPerDay": 0
+          "starGrowthPerDay": 2
         },
         {
           "owner": "Chalarangelo",
           "name": "30-seconds-of-code",
           "description": "Coding articles to level up your development skills",
           "url": "https://github.com/Chalarangelo/30-seconds-of-code",
-          "stars": 129671,
-          "forks": 12504,
+          "stars": 129682,
+          "forks": 12505,
           "language": "JavaScript",
           "createdAt": "2017-11-29T17:35:03Z",
-          "updatedAt": "2026-11-17T00:53:28Z",
-          "starGrowthPerDay": 4.63290236497869
+          "updatedAt": "2026-12-05T17:49:28Z",
+          "starGrowthPerDay": 11
         },
         {
           "owner": "microsoft",
           "name": "Web-Dev-For-Beginners",
           "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
           "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
-          "stars": 97232,
-          "forks": 16203,
+          "stars": 97242,
+          "forks": 16206,
           "language": "JavaScript",
           "createdAt": "2020-11-10T02:44:00Z",
-          "updatedAt": "2026-12-02T13:48:22Z",
-          "starGrowthPerDay": 0
+          "updatedAt": "2026-12-05T20:14:48Z",
+          "starGrowthPerDay": 10
         },
         {
           "owner": "THU-MAIC",
           "name": "OpenMAIC",
           "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
           "url": "https://github.com/THU-MAIC/OpenMAIC",
-          "stars": 45771,
-          "forks": 7033,
+          "stars": 45825,
+          "forks": 7038,
           "language": "TypeScript",
           "createdAt": "2026-03-11T10:13:16Z",
-          "updatedAt": "2026-12-05T06:50:05Z",
-          "starGrowthPerDay": 87.25299454043198
+          "updatedAt": "2026-12-06T05:31:36Z",
+          "starGrowthPerDay": 54
         },
         {
           "owner": "FreeCodeCampChina",
@@ -1041,24 +1041,24 @@
           "name": "comprehensive-rust",
           "description": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.",
           "url": "https://github.com/google/comprehensive-rust",
-          "stars": 33614,
-          "forks": 2111,
+          "stars": 33640,
+          "forks": 2114,
           "language": "Rust",
           "createdAt": "2022-12-21T15:17:24Z",
           "updatedAt": "2026-12-03T11:01:52Z",
-          "starGrowthPerDay": 16.215158277425413
+          "starGrowthPerDay": 26
         },
         {
           "owner": "TheAlgorithms",
           "name": "C",
           "description": "Collection of various algorithms in mathematics, machine learning, computer science, physics, etc implemented in C for educational purposes.",
           "url": "https://github.com/TheAlgorithms/C",
-          "stars": 22696,
+          "stars": 22699,
           "forks": 4813,
           "language": "C",
           "createdAt": "2016-07-16T10:17:03Z",
           "updatedAt": "2024-08-07T21:56:16Z",
-          "starGrowthPerDay": 2.316451182489345
+          "starGrowthPerDay": 3
         }
       ],
       "trending": [
@@ -1067,24 +1067,36 @@
           "name": "Visualize",
           "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
           "url": "https://github.com/Aaryan1524/Visualize",
-          "stars": 410,
-          "forks": 55,
+          "stars": 882,
+          "forks": 106,
           "language": "TypeScript",
           "createdAt": "2026-11-11T00:46:03Z",
-          "updatedAt": "2026-12-04T22:54:04Z",
-          "starGrowthPerDay": 142.0736473518769
+          "updatedAt": "2026-12-06T02:54:22Z",
+          "starGrowthPerDay": 472
         },
         {
           "owner": "molly554",
           "name": "whiteboard-ai-tutor",
           "description": "Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini & DeepSeek across 288 generation runs and 64 blind-reviewed boards.",
           "url": "https://github.com/molly554/whiteboard-ai-tutor",
-          "stars": 593,
+          "stars": 594,
           "forks": 28,
           "language": "HTML",
           "createdAt": "2026-11-11T11:22:21Z",
           "updatedAt": "2026-11-30T03:58:39Z",
-          "starGrowthPerDay": 2.3164181426444572
+          "starGrowthPerDay": 1
+        },
+        {
+          "owner": "yijiejiang",
+          "name": "kaogong-school",
+          "description": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
+          "url": "https://github.com/yijiejiang/kaogong-school",
+          "stars": 206,
+          "forks": 1,
+          "language": "Python",
+          "createdAt": "2026-11-16T10:01:26Z",
+          "updatedAt": "2026-12-04T03:26:53Z",
+          "starGrowthPerDay": 1
         },
         {
           "owner": "b8mi",
@@ -1096,19 +1108,7 @@
           "language": "Python",
           "createdAt": "2026-12-02T16:42:30Z",
           "updatedAt": "2026-12-02T18:37:42Z",
-          "starGrowthPerDay": 14.67064823674823
-        },
-        {
-          "owner": "yijiejiang",
-          "name": "kaogong-school",
-          "description": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
-          "url": "https://github.com/yijiejiang/kaogong-school",
-          "stars": 205,
-          "forks": 1,
-          "language": "Python",
-          "createdAt": "2026-11-16T10:01:26Z",
-          "updatedAt": "2026-12-04T03:26:53Z",
-          "starGrowthPerDay": 1.5442787617629716
+          "starGrowthPerDay": 0
         },
         {
           "owner": "shashank-785",
@@ -1167,12 +1167,12 @@
           "name": "k12-teacher-skills",
           "description": "Skills and eval rubrics for K-12 teachers, co-developed with Learning Commons",
           "url": "https://github.com/anthropics/k12-teacher-skills",
-          "stars": 673,
-          "forks": 119,
+          "stars": 676,
+          "forks": 120,
           "language": "Python",
           "createdAt": "2026-07-10T23:00:03Z",
           "updatedAt": "2026-12-01T20:41:58Z",
-          "starGrowthPerDay": 1.5442447294739714
+          "starGrowthPerDay": 3
         },
         {
           "owner": "lxh77721",
@@ -1192,11 +1192,11 @@
           "description": "🌳 AI-Powered Skill Tree for Lifelong Human Learning. 30+ skills from K-12 to career & social intelligence, built on cognitive science. | 人类养成记：AI 驱动的终身学习技能树",
           "url": "https://github.com/24kchengYe/human-skill-tree",
           "stars": 612,
-          "forks": 34,
+          "forks": 35,
           "language": "TypeScript",
           "createdAt": "2026-03-07T19:08:46Z",
           "updatedAt": "2026-03-25T05:22:57Z",
-          "starGrowthPerDay": 2.316367094210957
+          "starGrowthPerDay": 0
         },
         {
           "owner": "manim-kindergarten",
@@ -1220,7 +1220,7 @@
           "language": "Python",
           "createdAt": "2026-03-31T15:31:05Z",
           "updatedAt": "2026-12-05T03:06:21Z",
-          "starGrowthPerDay": 0.7721223647369857
+          "starGrowthPerDay": 0
         },
         {
           "owner": "OpenIntroStat",
@@ -1239,12 +1239,12 @@
           "name": "math-question-bank",
           "description": "本地化高中数学题库管理系统，支持 LaTeX 实时渲染、智能大模型 AI 解析与 OCR 公式识别。Localized High School Math Question Bank Management System, supporting real-time LaTeX rendering, smart LLM AI parsing & solving, and formula OCR recognition.",
           "url": "https://github.com/JudgePeach/math-question-bank",
-          "stars": 444,
-          "forks": 118,
+          "stars": 446,
+          "forks": 120,
           "language": "Python",
           "createdAt": "2026-06-05T07:03:21Z",
           "updatedAt": "2026-12-03T12:36:58Z",
-          "starGrowthPerDay": 3.088489458947943
+          "starGrowthPerDay": 2
         }
       ],
       "trending": [
@@ -1258,18 +1258,6 @@
           "language": "JavaScript",
           "createdAt": "2026-11-17T02:42:38Z",
           "updatedAt": "2026-11-17T03:05:54Z",
-          "starGrowthPerDay": 0.7721134774462882
-        },
-        {
-          "owner": "1281504089-cell",
-          "name": "kaixin-k12-tutor",
-          "description": "开心动力超级学霸，基于 DeepTutor 为小学、初中和高中学生开发的桌面版。自带 136 册中文教材，圈出课本原页就能问，语文、数学、英语等九科各有 AI 老师。",
-          "url": "https://github.com/1281504089-cell/kaixin-k12-tutor",
-          "stars": 9,
-          "forks": 3,
-          "language": "JavaScript",
-          "createdAt": "2026-11-06T14:32:43Z",
-          "updatedAt": "2026-12-05T06:03:30Z",
           "starGrowthPerDay": 0
         }
       ]
@@ -1281,96 +1269,96 @@
           "name": "hyperframes",
           "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
           "url": "https://github.com/heygen-com/hyperframes",
-          "stars": 95995,
-          "forks": 9082,
+          "stars": 96380,
+          "forks": 9158,
           "language": "TypeScript",
           "createdAt": "2026-03-10T01:51:06Z",
-          "updatedAt": "2026-12-05T08:37:16Z",
-          "starGrowthPerDay": 463.25592348298966
+          "updatedAt": "2026-12-06T08:29:26Z",
+          "starGrowthPerDay": 385
         },
         {
           "owner": "Anil-matcha",
           "name": "Open-Generative-AI",
           "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
           "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-          "stars": 37717,
-          "forks": 7230,
+          "stars": 37880,
+          "forks": 7262,
           "language": "JavaScript",
           "createdAt": "2023-05-09T14:12:37Z",
-          "updatedAt": "2026-12-04T11:38:36Z",
-          "starGrowthPerDay": 110.40932744346566
+          "updatedAt": "2026-12-06T05:48:56Z",
+          "starGrowthPerDay": 163
         },
         {
           "owner": "invoke-ai",
           "name": "InvokeAI",
           "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
           "url": "https://github.com/invoke-ai/InvokeAI",
-          "stars": 29240,
-          "forks": 3143,
+          "stars": 29244,
+          "forks": 3144,
           "language": "TypeScript",
           "createdAt": "2022-08-17T01:04:27Z",
           "updatedAt": "2026-12-05T00:11:10Z",
-          "starGrowthPerDay": 9.26511838686425
+          "starGrowthPerDay": 4
         },
         {
           "owner": "HBAI-Ltd",
           "name": "Toonflow-app",
           "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
           "url": "https://github.com/HBAI-Ltd/Toonflow-app",
-          "stars": 23712,
-          "forks": 4358,
+          "stars": 23757,
+          "forks": 4369,
           "language": "TypeScript",
           "createdAt": "2026-01-29T10:25:45Z",
           "updatedAt": "2026-11-27T15:31:55Z",
-          "starGrowthPerDay": 68.71629470257652
+          "starGrowthPerDay": 45
         },
         {
           "owner": "greensock",
           "name": "gsap-skills",
           "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
           "url": "https://github.com/greensock/gsap-skills",
-          "stars": 19557,
-          "forks": 1266,
+          "stars": 19590,
+          "forks": 1275,
           "language": null,
           "createdAt": "2026-03-04T17:22:35Z",
           "updatedAt": "2026-07-29T17:36:08Z",
-          "starGrowthPerDay": 43.237219138699835
+          "starGrowthPerDay": 33
         },
         {
           "owner": "duixcom",
           "name": "Duix-Avatar",
           "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
           "url": "https://github.com/duixcom/Duix-Avatar",
-          "stars": 16557,
-          "forks": 2829,
+          "stars": 16566,
+          "forks": 2830,
           "language": "C",
           "createdAt": "2024-12-24T03:00:26Z",
           "updatedAt": "2026-04-21T07:06:36Z",
-          "starGrowthPerDay": 9.26511838686425
+          "starGrowthPerDay": 9
         },
         {
           "owner": "JuneYaooo",
           "name": "rea-video",
           "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
           "url": "https://github.com/JuneYaooo/rea-video",
-          "stars": 16308,
-          "forks": 2348,
+          "stars": 16535,
+          "forks": 2382,
           "language": "Python",
           "createdAt": "2026-10-29T16:15:01Z",
           "updatedAt": "2026-12-05T03:13:17Z",
-          "starGrowthPerDay": 243.98145085409192
+          "starGrowthPerDay": 227
         },
         {
           "owner": "waooAI",
           "name": "waoowaoo",
           "description": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.",
           "url": "https://github.com/waooAI/waoowaoo",
-          "stars": 15050,
+          "stars": 15052,
           "forks": 3254,
           "language": "TypeScript",
           "createdAt": "2026-01-22T12:09:36Z",
           "updatedAt": "2026-09-21T10:39:25Z",
-          "starGrowthPerDay": 12.353491182485667
+          "starGrowthPerDay": 2
         },
         {
           "owner": "HumanAIGC",
@@ -1389,134 +1377,134 @@
           "name": "SadTalker",
           "description": "[CVPR 2023] SadTalker：Learning Realistic 3D Motion Coefficients for Stylized Audio-Driven Single Image Talking Face Animation",
           "url": "https://github.com/OpenTalker/SadTalker",
-          "stars": 14234,
-          "forks": 2722,
+          "stars": 14237,
+          "forks": 2723,
           "language": "Python",
           "createdAt": "2022-11-23T02:18:18Z",
           "updatedAt": "2024-06-26T12:51:53Z",
-          "starGrowthPerDay": 0
+          "starGrowthPerDay": 3
         }
       ],
       "trending": [
-        {
-          "owner": "scrolltide",
-          "name": "ai-studio-skill",
-          "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
-          "url": "https://github.com/scrolltide/ai-studio-skill",
-          "stars": 609,
-          "forks": 87,
-          "language": "JavaScript",
-          "createdAt": "2026-11-23T15:23:25Z",
-          "updatedAt": "2026-12-03T12:30:00Z",
-          "starGrowthPerDay": 67.17037237548377
-        },
-        {
-          "owner": "Steller-Chen",
-          "name": "VideoRSI-code",
-          "description": "Code for VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
-          "url": "https://github.com/Steller-Chen/VideoRSI-code",
-          "stars": 306,
-          "forks": 5,
-          "language": "Python",
-          "createdAt": "2026-11-30T14:34:30Z",
-          "updatedAt": "2026-12-02T05:36:39Z",
-          "starGrowthPerDay": 76.43525064079846
-        },
-        {
-          "owner": "VaibhavErdogan",
-          "name": "genmo-ai-pro",
-          "description": "Genmo AI Pro for Windows 10/11. Generates short video clips and animations from text prompts or still images, letting creators prototype scenes, storyboards and social media content quickly.",
-          "url": "https://github.com/VaibhavErdogan/genmo-ai-pro",
-          "stars": 328,
-          "forks": 0,
-          "language": "Rust",
-          "createdAt": "2026-11-28T16:26:34Z",
-          "updatedAt": "2026-11-28T17:17:04Z",
-          "starGrowthPerDay": 49.10172741062852
-        },
         {
           "owner": "fahniazz",
           "name": "claude-shorts-skills",
           "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.",
           "url": "https://github.com/fahniazz/claude-shorts-skills",
-          "stars": 543,
-          "forks": 73,
+          "stars": 557,
+          "forks": 75,
           "language": "TypeScript",
           "createdAt": "2026-11-18T07:33:11Z",
           "updatedAt": "2026-12-04T04:46:45Z",
-          "starGrowthPerDay": 18.52975789668518
+          "starGrowthPerDay": 14
         },
         {
-          "owner": "palash-alt",
-          "name": "youtube-ai-video-editing-system",
-          "description": "Shape raw footage into polished stories with an AI-driven visual workflow",
-          "url": "https://github.com/palash-alt/youtube-ai-video-editing-system",
-          "stars": 120,
+          "owner": "samuelivanov1993",
+          "name": "d5-render-2-9",
+          "description": "D5 Render 2 9: real-time architectural rendering engine for Windows 10/11, with ray-traced GI, AI-assisted scene enhancement, material and lighting libraries and animation export for architectural visualization studios.",
+          "url": "https://github.com/samuelivanov1993/d5-render-2-9",
+          "stars": 91,
+          "forks": 0,
+          "language": "Rust",
+          "createdAt": "2026-12-03T23:07:04Z",
+          "updatedAt": "2026-12-03T23:12:25Z",
+          "starGrowthPerDay": 38.04446127051197
+        },
+        {
+          "owner": "bitpatchsouth07",
+          "name": "wondershare-virbo-pro",
+          "description": "Wondershare Virbo Pro: AI avatar video generator for Windows 10/11, with talking photo animation, text-to-speech voice cloning, multi-language lip sync and template library for marketing and social media teams.",
+          "url": "https://github.com/bitpatchsouth07/wondershare-virbo-pro",
+          "stars": 89,
+          "forks": 0,
+          "language": "Rust",
+          "createdAt": "2026-12-03T23:35:15Z",
+          "updatedAt": "2026-12-03T23:40:10Z",
+          "starGrowthPerDay": 37.51528376055983
+        },
+        {
+          "owner": "runeBl4z3",
+          "name": "seedance-2-5-api-sdk",
+          "description": "Python SDK for Seedance and Flash: text/image-to-video, references, edit, extend, native 4K",
+          "url": "https://github.com/runeBl4z3/seedance-2-5-api-sdk",
+          "stars": 164,
           "forks": 0,
           "language": "HTML",
-          "createdAt": "2026-12-01T10:38:10Z",
-          "updatedAt": "2026-12-05T06:16:35Z",
-          "starGrowthPerDay": 30.596994642073152
+          "createdAt": "2026-11-26T23:46:43Z",
+          "updatedAt": "2026-12-06T03:51:36Z",
+          "starGrowthPerDay": 17.513128357452324
         },
         {
-          "owner": "TizenryA",
-          "name": "drawing-studio-release",
-          "description": "Mobile-first private Colab & ComfyUI image/video generation studio (v1.0.42 public-ready release).",
-          "url": "https://github.com/TizenryA/drawing-studio-release",
-          "stars": 97,
-          "forks": 23,
-          "language": "Python",
-          "createdAt": "2026-11-27T12:27:58Z",
-          "updatedAt": "2026-12-04T08:11:34Z",
-          "starGrowthPerDay": 12.363454220588789
+          "owner": "SenpaiSpider664",
+          "name": "3ds-max-modeling-suite",
+          "description": "Max Modeling Suite: AI-Assisted Animation, Arnold Rendering, Artist-Focused Workflows",
+          "url": "https://github.com/SenpaiSpider664/3ds-max-modeling-suite",
+          "stars": 165,
+          "forks": 0,
+          "language": "HTML",
+          "createdAt": "2026-11-26T19:47:19Z",
+          "updatedAt": "2026-12-06T01:33:20Z",
+          "starGrowthPerDay": 17.312558942668982
         },
         {
           "owner": "michaelrubloff",
           "name": "splat-walkthrough",
           "description": "Turn a Gaussian splat into video that looks filmed on a phone. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.",
           "url": "https://github.com/michaelrubloff/splat-walkthrough",
-          "stars": 44,
-          "forks": 6,
+          "stars": 73,
+          "forks": 9,
           "language": "TypeScript",
           "createdAt": "2026-12-03T17:30:47Z",
           "updatedAt": "2026-12-04T15:48:54Z",
-          "starGrowthPerDay": 26.904494776036856
+          "starGrowthPerDay": 29
         },
         {
-          "owner": "alinuo666",
-          "name": "ComfyUI-Banzhang-All",
-          "description": "ComfyUI custom node pack for MiniMax H3 video generation - three-pass workflow, HD video on a 6 GB GPU. 面向 MiniMax H3 的 ComfyUI 中文插件：三采工作流，6GB 显存也能跑高清视频。",
-          "url": "https://github.com/alinuo666/ComfyUI-Banzhang-All",
-          "stars": 106,
-          "forks": 15,
-          "language": "Python",
-          "createdAt": "2026-11-12T06:37:26Z",
-          "updatedAt": "2026-12-05T08:15:25Z",
-          "starGrowthPerDay": 4.590904948301665
-        },
-        {
-          "owner": "WoYun520",
-          "name": "codefilm-studio",
-          "description": "1 Unified AI Agent Skill + 32 Pure-Code WebGL2 & Canvas 1080p60 Commercial Film Style Packs (Zero AI Video Credits)",
-          "url": "https://github.com/WoYun520/codefilm-studio",
-          "stars": 65,
-          "forks": 6,
+          "owner": "synvia-corp",
+          "name": "Open-Higgsfield",
+          "description": "Free and Open-source alternative to Higgsfield — Un-Sensored AI image and video generation & cinema studio with 20+ models (Flux, SDXL, Midjourney, Ideogram). Self-hosted, customizable, MIT licensed.",
+          "url": "https://github.com/synvia-corp/Open-Higgsfield",
+          "stars": 56,
+          "forks": 10,
           "language": "HTML",
-          "createdAt": "2026-12-01T05:58:03Z",
-          "updatedAt": "2026-12-01T13:39:34Z",
-          "starGrowthPerDay": 7.72073238795944
+          "createdAt": "2026-12-04T00:36:38Z",
+          "updatedAt": "2026-12-06T08:17:13Z",
+          "starGrowthPerDay": 24.037026081743175
         },
         {
-          "owner": "rameshyildir1m",
-          "name": "domo-ai-pro",
-          "description": "Domo AI Pro for Windows 10/11. Generates and restyles video clips from text prompts or uploaded footage, turning photos and short recordings into anime, 3D and painted-look animations ready to export.",
-          "url": "https://github.com/rameshyildir1m/domo-ai-pro",
-          "stars": 322,
-          "forks": 0,
+          "owner": "TizenryA",
+          "name": "drawing-studio-release",
+          "description": "Mobile-first private Colab & ComfyUI image/video generation studio (v1.0.42 public-ready release).",
+          "url": "https://github.com/TizenryA/drawing-studio-release",
+          "stars": 102,
+          "forks": 24,
+          "language": "Python",
+          "createdAt": "2026-11-27T12:27:58Z",
+          "updatedAt": "2026-12-04T08:11:34Z",
+          "starGrowthPerDay": 5
+        },
+        {
+          "owner": "wrong-nebula",
+          "name": "bonedry",
+          "description": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
+          "url": "https://github.com/wrong-nebula/bonedry",
+          "stars": 22,
+          "forks": 2,
           "language": "Rust",
-          "createdAt": "2026-11-28T16:47:02Z",
-          "updatedAt": "2026-11-28T17:17:14Z",
-          "starGrowthPerDay": 0
+          "createdAt": "2026-12-04T20:06:18Z",
+          "updatedAt": "2026-12-06T06:07:55Z",
+          "starGrowthPerDay": 14.497809692755961
+        },
+        {
+          "owner": "domg73",
+          "name": "poser",
+          "description": "Minimal standalone 3D pose-composition tool for creating PNG references and JSON scenes for ComfyUI and image/video generation pipelines.",
+          "url": "https://github.com/domg73/poser",
+          "stars": 22,
+          "forks": 3,
+          "language": "HTML",
+          "createdAt": "2026-12-04T17:16:19Z",
+          "updatedAt": "2026-12-06T06:37:05Z",
+          "starGrowthPerDay": 13.451423927484596
         }
       ]
     },
@@ -1525,122 +1513,122 @@
         {
           "owner": "morluto",
           "name": "rea",
-          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
           "url": "https://github.com/morluto/rea",
-          "stars": 489880,
-          "forks": 118376,
+          "stars": 490786,
+          "forks": 118526,
           "language": "TypeScript",
           "createdAt": "2026-04-14T00:51:32Z",
-          "updatedAt": "2026-12-05T08:41:39Z",
-          "starGrowthPerDay": 1000.5925845304206
+          "updatedAt": "2026-12-06T08:25:38Z",
+          "starGrowthPerDay": 906
         },
         {
           "owner": "openclaw",
           "name": "openclaw",
           "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
           "url": "https://github.com/openclaw/openclaw",
-          "stars": 395662,
-          "forks": 83082,
+          "stars": 395719,
+          "forks": 83100,
           "language": "TypeScript",
           "createdAt": "2025-11-24T10:16:47Z",
-          "updatedAt": "2026-12-05T08:45:28Z",
-          "starGrowthPerDay": 30.882487176864835
-        },
-        {
-          "owner": "mattpocock",
-          "name": "skills",
-          "description": "Skills for Real Engineers. Straight from my .agents directory.",
-          "url": "https://github.com/mattpocock/skills",
-          "stars": 339866,
-          "forks": 28772,
-          "language": "Shell",
-          "createdAt": "2026-02-03T11:15:53Z",
-          "updatedAt": "2026-12-05T07:40:49Z",
-          "starGrowthPerDay": 949.6364806885937
+          "updatedAt": "2026-12-06T08:31:25Z",
+          "starGrowthPerDay": 57
         },
         {
           "owner": "NousResearch",
           "name": "hermes-agent",
           "description": "The agent that grows with you",
           "url": "https://github.com/NousResearch/hermes-agent",
-          "stars": 268421,
-          "forks": 61163,
+          "stars": 268631,
+          "forks": 61242,
           "language": "Python",
           "createdAt": "2025-07-22T22:22:28Z",
-          "updatedAt": "2026-12-05T08:42:16Z",
-          "starGrowthPerDay": 244.7437108766538
+          "updatedAt": "2026-12-06T08:29:16Z",
+          "starGrowthPerDay": 210
         },
         {
           "owner": "torvalds",
           "name": "linux",
           "description": "Linux kernel source tree",
           "url": "https://github.com/torvalds/linux",
-          "stars": 257153,
-          "forks": 67021,
+          "stars": 257288,
+          "forks": 67106,
           "language": "C",
           "createdAt": "2011-09-04T22:48:12Z",
-          "updatedAt": "2026-12-05T04:20:24Z",
-          "starGrowthPerDay": 46.164064935699976
+          "updatedAt": "2026-12-06T02:33:47Z",
+          "starGrowthPerDay": 135
         },
         {
           "owner": "react",
           "name": "react",
           "description": "The library for web and native user interfaces.",
           "url": "https://github.com/react/react",
-          "stars": 252415,
-          "forks": 51991,
+          "stars": 252451,
+          "forks": 52055,
           "language": "JavaScript",
           "createdAt": "2013-05-24T16:15:54Z",
-          "updatedAt": "2026-12-05T08:45:44Z",
-          "starGrowthPerDay": 51.06837187293595
+          "updatedAt": "2026-12-06T01:57:20Z",
+          "starGrowthPerDay": 36
         },
         {
           "owner": "anomalyco",
           "name": "opencode",
           "description": "The open source coding agent.",
           "url": "https://github.com/anomalyco/opencode",
-          "stars": 231126,
-          "forks": 31587,
+          "stars": 231297,
+          "forks": 31637,
           "language": "TypeScript",
           "createdAt": "2025-04-30T20:08:00Z",
-          "updatedAt": "2026-12-05T08:12:58Z",
-          "starGrowthPerDay": 181.4346121640809
-        },
-        {
-          "owner": "firecrawl",
-          "name": "firecrawl",
-          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "stars": 216954,
-          "forks": 11630,
-          "language": "TypeScript",
-          "createdAt": "2024-04-15T21:02:29Z",
-          "updatedAt": "2026-12-05T03:03:06Z",
-          "starGrowthPerDay": 521.9140332890157
-        },
-        {
-          "owner": "n8n-io",
-          "name": "n8n",
-          "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "url": "https://github.com/n8n-io/n8n",
-          "stars": 213142,
-          "forks": 61754,
-          "language": "TypeScript",
-          "createdAt": "2019-06-22T09:24:21Z",
-          "updatedAt": "2026-12-05T08:34:03Z",
-          "starGrowthPerDay": 77.20621794216208
+          "updatedAt": "2026-12-06T08:31:22Z",
+          "starGrowthPerDay": 171
         },
         {
           "owner": "yt-dlp",
           "name": "yt-dlp",
           "description": "A feature-rich command-line audio/video downloader",
           "url": "https://github.com/yt-dlp/yt-dlp",
-          "stars": 212993,
-          "forks": 18910,
+          "stars": 213265,
+          "forks": 18944,
           "language": "Python",
           "createdAt": "2020-10-26T04:22:55Z",
-          "updatedAt": "2026-12-05T06:51:48Z",
-          "starGrowthPerDay": 95.46193286213065
+          "updatedAt": "2026-12-06T01:08:49Z",
+          "starGrowthPerDay": 272
+        },
+        {
+          "owner": "n8n-io",
+          "name": "n8n",
+          "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+          "url": "https://github.com/n8n-io/n8n",
+          "stars": 213238,
+          "forks": 61758,
+          "language": "TypeScript",
+          "createdAt": "2019-06-22T09:24:21Z",
+          "updatedAt": "2026-12-06T02:39:40Z",
+          "starGrowthPerDay": 96
+        },
+        {
+          "owner": "tensorflow",
+          "name": "tensorflow",
+          "description": "An Open Source Machine Learning Framework for Everyone",
+          "url": "https://github.com/tensorflow/tensorflow",
+          "stars": 201410,
+          "forks": 77315,
+          "language": "C++",
+          "createdAt": "2015-11-07T01:19:20Z",
+          "updatedAt": "2026-12-06T08:04:21Z",
+          "starGrowthPerDay": 49.76403894654248
+        },
+        {
+          "owner": "microsoft",
+          "name": "vscode",
+          "description": "Visual Studio Code",
+          "url": "https://github.com/microsoft/vscode",
+          "stars": 195501,
+          "forks": 46326,
+          "language": "TypeScript",
+          "createdAt": "2015-09-03T20:23:38Z",
+          "updatedAt": "2026-12-06T08:13:20Z",
+          "starGrowthPerDay": 47.5497363004872
         }
       ],
       "trending": [
@@ -1649,72 +1637,120 @@
           "name": "forma",
           "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
           "url": "https://github.com/wrong-nebula/forma",
-          "stars": 8273,
-          "forks": 673,
+          "stars": 10379,
+          "forks": 818,
           "language": "Rust",
           "createdAt": "2026-12-02T18:09:07Z",
-          "updatedAt": "2026-12-04T18:39:30Z",
-          "starGrowthPerDay": 2351.674226980334
+          "updatedAt": "2026-12-05T18:21:20Z",
+          "starGrowthPerDay": 2106
+        },
+        {
+          "owner": "gamingwithhomie",
+          "name": "larp",
+          "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+          "url": "https://github.com/gamingwithhomie/larp",
+          "stars": 3274,
+          "forks": 568,
+          "language": "HLSL",
+          "createdAt": "2026-12-05T11:09:19Z",
+          "updatedAt": "2026-12-06T01:06:02Z",
+          "starGrowthPerDay": 3274
         },
         {
           "owner": "mxhm11cr",
           "name": "WSM",
           "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
           "url": "https://github.com/mxhm11cr/WSM",
-          "stars": 3412,
-          "forks": 213,
+          "stars": 3915,
+          "forks": 247,
           "language": "C++",
           "createdAt": "2026-12-02T08:36:55Z",
-          "updatedAt": "2026-12-04T15:47:57Z",
-          "starGrowthPerDay": 909.4787391276539
+          "updatedAt": "2026-12-05T22:09:59Z",
+          "starGrowthPerDay": 503
         },
         {
-          "owner": "luka0x12",
-          "name": "Lyra",
-          "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-          "url": "https://github.com/luka0x12/Lyra",
-          "stars": 1515,
-          "forks": 157,
+          "owner": "rinbayconra1977",
+          "name": "mit-institute-free-ai-api",
+          "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+          "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+          "stars": 1232,
+          "forks": 26,
+          "language": null,
+          "createdAt": "2026-12-04T15:01:52Z",
+          "updatedAt": "2026-12-04T15:15:39Z",
+          "starGrowthPerDay": 712.5849138785841
+        },
+        {
+          "owner": "okimesem1983",
+          "name": "blender-ai-mcp-addon",
+          "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+          "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+          "stars": 1214,
+          "forks": 3,
+          "language": null,
+          "createdAt": "2026-12-04T15:18:15Z",
+          "updatedAt": "2026-12-04T15:19:32Z",
+          "starGrowthPerDay": 713
+        },
+        {
+          "owner": "MiniMax-AI",
+          "name": "MiniMax-M4",
+          "description": null,
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "stars": 1055,
+          "forks": 43,
+          "language": null,
+          "createdAt": "2026-12-03T07:05:26Z",
+          "updatedAt": "2026-12-04T07:22:21Z",
+          "starGrowthPerDay": 344.7967927664453
+        },
+        {
+          "owner": "seeARMS",
+          "name": "keystone",
+          "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+          "url": "https://github.com/seeARMS/keystone",
+          "stars": 1125,
+          "forks": 128,
           "language": "Python",
-          "createdAt": "2026-12-02T20:52:39Z",
-          "updatedAt": "2026-12-03T20:44:32Z",
-          "starGrowthPerDay": 607.1504742549038
+          "createdAt": "2026-12-01T19:40:17Z",
+          "updatedAt": "2026-12-06T05:39:33Z",
+          "starGrowthPerDay": 248.0392851765027
         },
         {
-          "owner": "paipiange",
-          "name": "uncensored-nsfw-ai-zh",
-          "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-          "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-          "stars": 1236,
-          "forks": 253,
-          "language": "HTML",
-          "createdAt": "2026-12-01T11:45:03Z",
-          "updatedAt": "2026-12-02T23:35:02Z",
-          "starGrowthPerDay": 101.13897693185285
+          "owner": "Futureppo",
+          "name": "fuck_baidunetdisk",
+          "description": "去你妈的限速，百度网盘不限速下载！",
+          "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+          "stars": 1213,
+          "forks": 319,
+          "language": "Go",
+          "createdAt": "2026-11-30T11:52:19Z",
+          "updatedAt": "2026-12-05T15:21:34Z",
+          "starGrowthPerDay": 206.9772066280104
         },
         {
           "owner": "EchoStretch",
           "name": "kstuff-ng",
           "description": null,
           "url": "https://github.com/EchoStretch/kstuff-ng",
-          "stars": 1129,
-          "forks": 43,
+          "stars": 1188,
+          "forks": 44,
           "language": "C",
           "createdAt": "2026-11-30T01:52:39Z",
           "updatedAt": "2026-12-04T23:19:31Z",
-          "starGrowthPerDay": 61.7642607217422
+          "starGrowthPerDay": 59
         },
         {
-          "owner": "Wangdev0",
-          "name": "ebti",
-          "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-          "url": "https://github.com/Wangdev0/ebti",
-          "stars": 1163,
-          "forks": 132,
-          "language": "TypeScript",
-          "createdAt": "2026-11-30T16:12:36Z",
-          "updatedAt": "2026-12-01T10:49:09Z",
-          "starGrowthPerDay": 2.3161597770653324
+          "owner": "paipiange",
+          "name": "uncensored-nsfw-ai-zh",
+          "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+          "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+          "stars": 1272,
+          "forks": 262,
+          "language": "HTML",
+          "createdAt": "2026-12-01T11:45:03Z",
+          "updatedAt": "2026-12-06T03:55:19Z",
+          "starGrowthPerDay": 36
         }
       ]
     }
